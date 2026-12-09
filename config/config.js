@@ -1,7 +1,6 @@
 import profile from "./profile.png";
-import og_image from "./og_image_haris.png";
+import og_image from "./og_image.png";
 import google_seo_image from "./seo_thumbnail_haris.png";
-import twitter_image from "./twitter_image_haris.png";
 
 export const person = {
   name: "Haris Amjad",
@@ -304,7 +303,7 @@ export const SEO = {
     "Haris Amjad builds mobile apps and the backends behind them: React Native, Node.js, NestJS and PostgreSQL. 8+ years shipping for teams in Pakistan, the UAE, Nigeria, Chile and the US.",
   og_img: og_image.src,
   seo_img: google_seo_image.src,
-  twitter_img: twitter_image.src,
+  twitter_img: og_image.src,
   url: "https://www.theharisamjad.com",
 };
 
