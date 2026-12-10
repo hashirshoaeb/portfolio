@@ -4,6 +4,7 @@ import { SiteHeader } from "../components/SiteHeader";
 import { Phone } from "../components/Phone";
 import { ProductDetails } from "../components/ProductDetails";
 import { WorkTable } from "../components/WorkTable";
+import { Rescue } from "../components/Rescue";
 import { About } from "../components/About";
 import { Contact } from "../components/Contact";
 import {
@@ -93,6 +94,8 @@ export default function Home() {
           selectedId={selectedId}
           onSelect={select}
         />
+
+        <Rescue />
 
         <About />
       </main>

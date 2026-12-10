@@ -647,6 +647,124 @@ button {
   }
 }
 
+// --------------------------------------------------------------- rescue
+
+.rescue__lead {
+  max-width: 40em;
+  margin-top: 28px;
+  font-size: clamp(17px, 1rem + 0.35vw, 20px);
+  color: var(--grey);
+}
+
+.rescue__compare {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: start;
+  gap: 32px;
+  margin-top: 40px;
+}
+
+.rescue__label {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--grey);
+
+  .rescue__col--after & {
+    color: var(--pine);
+  }
+}
+
+.rescue__list {
+  margin-top: 12px;
+  border-top: 1px solid var(--hairline);
+
+  li {
+    padding: 10px 0 10px 24px;
+    border-bottom: 1px solid var(--hairline);
+    position: relative;
+
+    &::before {
+      position: absolute;
+      left: 0;
+      font-weight: 700;
+    }
+  }
+
+  .rescue__col--before & li {
+    color: var(--grey);
+
+    &::before {
+      content: "×";
+    }
+  }
+
+  .rescue__col--after & li::before {
+    content: "✓";
+    color: var(--pine);
+  }
+}
+
+.rescue__arrow {
+  align-self: center;
+  font-size: 32px;
+  color: var(--grey);
+}
+
+.rescue__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+  margin-top: 36px;
+}
+
+.rescue__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  li {
+    padding: 6px 14px;
+    border: 1px solid var(--hairline);
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 600;
+
+    &:last-child {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--paper);
+    }
+  }
+}
+
+.rescue__open {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rescue__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--pine);
+}
+
+@media (max-width: 760px) {
+  .rescue__compare {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .rescue__arrow {
+    justify-self: start;
+    transform: rotate(90deg);
+  }
+}
+
 // ---------------------------------------------------------------- about
 
 .about {

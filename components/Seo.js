@@ -1,5 +1,5 @@
 import Head from "next/head";
-import { person } from "../config/config";
+import { person, rescue } from "../config/config";
 
 export const Seo = ({ seo, path = "/", title = seo.title }) => {
   const absolute = (p) => `${seo.url}${p}`;
@@ -28,13 +28,27 @@ export const Seo = ({ seo, path = "/", title = seo.title }) => {
     ],
     knowsAbout: [
       "React Native",
+      "React.js",
+      "iOS Development",
+      "Android Development",
       "Expo",
       "TypeScript",
       "Node.js",
       "NestJS",
       "PostgreSQL",
       "Mobile Application Development",
+      "Taking AI-built apps to production",
     ],
+    makesOffer: {
+      "@type": "Offer",
+      itemOffered: {
+        "@type": "Service",
+        name: "AI-built app to production",
+        description: rescue.lead,
+        serviceType: "Mobile and web app development",
+        areaServed: "Worldwide",
+      },
+    },
     description: seo.description,
   };
 
@@ -44,6 +58,9 @@ export const Seo = ({ seo, path = "/", title = seo.title }) => {
       <meta name="viewport" content="width=device-width, initial-scale=1" />
       <meta name="description" content={seo.description} />
       <meta name="author" content={person.name} />
+      {seo.keywords && (
+        <meta name="keywords" content={seo.keywords.join(", ")} />
+      )}
       <meta name="robots" content="index, follow" />
       <meta name="theme-color" content="#FFFFFF" />
       <link rel="canonical" href={pageUrl} />

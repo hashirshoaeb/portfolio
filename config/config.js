@@ -246,6 +246,32 @@ export const products = [
 
 export const defaultProductId = "samu";
 
+// The "AI-built app to production" service, shown between Work and About.
+export const rescue = {
+  title: "I turn AI-built apps into apps that ship.",
+  lead: "Built your app with Cursor, Lovable, Bolt, Replit or v0 and it won't hold up in production? I take vibe-coded React Native and React.js apps and make them stable, fast and ready for the App Store and Google Play.",
+  before: {
+    label: "Go from this",
+    items: [
+      "Crashes and red-screen TypeErrors",
+      "8-second loads and janky screens",
+      "// TODO: fix, scattered through the code",
+      "Builds that fail store review",
+    ],
+  },
+  after: {
+    label: "To this",
+    items: [
+      "Crash reporting with Sentry and Crashlytics, and the crashes fixed",
+      "Fast startup and smooth lists on iOS and Android",
+      "Typed, tested code with a real backend and database",
+      "Released and live on the App Store and Google Play",
+    ],
+  },
+  tags: ["React Native", "React.js", "iOS & Android", "8+ years"],
+  availability: "Open to remote and contract work",
+};
+
 export const about = {
   paragraphs: [
     "I'm a full-stack engineer based in Islamabad. Most of my work is React Native, and I usually own the backend behind the app too: the API, the database and the release pipeline.",
@@ -292,7 +318,7 @@ export const about = {
 export const contact = {
   title: "Hiring a full-stack engineer, or need an app built?",
   description:
-    "I'm looking for a senior remote role, and I take on contract builds for mobile apps and their backends. Email is the quickest way to reach me.",
+    "I'm looking for a senior remote role, and I take on contract builds for mobile apps and their backends, including taking AI-built apps to production. Email is the quickest way to reach me.",
 };
 
 // SEARCH ENGINE
@@ -300,7 +326,19 @@ export const SEO = {
   name: "Haris Amjad",
   title: "Haris Amjad | Senior Full-Stack Engineer, React Native",
   description:
-    "Haris Amjad builds mobile apps and the backends behind them: React Native, Node.js, NestJS and PostgreSQL. 8+ years shipping for teams in Pakistan, the UAE, Nigeria, Chile and the US.",
+    "Haris Amjad turns AI-built apps into apps that ship. Senior React Native and React.js engineer for iOS and Android, with Node.js, NestJS and PostgreSQL backends. 8+ years, open to remote and contract work.",
+  keywords: [
+    "React Native developer",
+    "React.js developer",
+    "iOS and Android app developer",
+    "fix AI-built app",
+    "vibe-coded app to production",
+    "Cursor Lovable Bolt app fix",
+    "mobile app rescue",
+    "full-stack engineer",
+    "contract mobile developer",
+    "remote React Native engineer",
+  ],
   og_img: og_image.src,
   seo_img: google_seo_image.src,
   twitter_img: og_image.src,

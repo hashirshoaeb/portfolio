@@ -16,6 +16,9 @@ export const SiteHeader = () => (
             <a href="#work">Work</a>
           </li>
           <li>
+            <a href="#ai-apps">AI apps</a>
+          </li>
+          <li>
             <a href="#about">About</a>
           </li>
           <li>
