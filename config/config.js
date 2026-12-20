@@ -17,18 +17,20 @@ export const person = {
 };
 
 export const hero = {
-  lines: ["I build mobile apps", "and the backends", "behind them."],
-  lead: "Senior full-stack engineer. React Native first, with Node.js, NestJS and PostgreSQL underneath. 8+ years shipping for teams in Pakistan, the UAE, Nigeria, Chile and the US.",
+  lines: ["I take apps from", "idea or AI draft", "to the app stores."],
+  lead: "Senior full-stack engineer, React Native first. I build the app and the backend behind it, and I've shipped for teams in the US, the UAE, Nigeria, Chile and Pakistan.",
+  primary: "Get a free App Check",
+  secondary: "See packages and prices",
 };
 
 export const workIntro = {
   title:
-    "Seven products I built, from a Dubai trading app to a restaurant POS running in Islamabad.",
+    "12+ apps shipped. Here are a few, from a Dubai trading app to a restaurant POS running in Islamabad.",
   hint: "Tap an icon to see what I did and what changed.",
 };
 
 /*
- * The seven products, in the order they appear on the phone and in the table.
+ * The featured products, in the order they appear on the phone and in the table.
  * `notification` is the best result: shown in the phone banner and the table.
  * To use a real app icon, add `icon: "/icons/<file>.png"`; otherwise a
  * letter tile in `color` is drawn.
@@ -41,7 +43,7 @@ export const products = [
     color: "#04FB31",
     ink: "#000501",
     icon: "/icons/samu.svg",
-    role: "Senior Software Engineer",
+    role: "Full Stack Developer (Mobile & Web)",
     where: "Nigeria, remote",
     when: "Dec 2025 to Oct 2026",
     description:
@@ -72,6 +74,37 @@ export const products = [
         href: "https://play.google.com/store/apps/details?id=com.samuapp",
       },
       { title: "Website", href: "https://samuapp.com" },
+    ],
+  },
+  {
+    id: "xenia",
+    name: "Xenia",
+    letter: "X",
+    color: "#320471",
+    ink: "#FFFFFF",
+    icon: "/icons/xenia.png",
+    role: "Senior Mobile Application Developer",
+    where: "US, remote",
+    when: "",
+    description:
+      "An operations app for deskless teams in hospitality, senior living and education: tasks, work orders, maintenance and team chat in one place.",
+    notification: "Shipped offline mode for frontline teams",
+    results: [
+      "Delivered the production app across multiple workspaces, with role-based access",
+      "Built offline mode so staff can keep working without a stable connection",
+      "Improved performance with leaner state management and better memory handling",
+      "Kept the codebase in TypeScript strict mode, with ESLint, Prettier and code review",
+    ],
+    stack: ["React Native", "TypeScript", "ESLint", "Prettier"],
+    links: [
+      {
+        title: "App Store",
+        href: "https://apps.apple.com/app/id1605760701",
+      },
+      {
+        title: "Website",
+        href: "https://xenia.team",
+      },
     ],
   },
   {
@@ -112,7 +145,7 @@ export const products = [
     color: "#5CC98F",
     ink: "#17181C",
     icon: "/icons/fasset.png",
-    role: "Senior Software Engineer, React Native",
+    role: "Senior React Native Engineer",
     where: "Dubai",
     when: "Mar to Nov 2024",
     description:
@@ -142,9 +175,9 @@ export const products = [
     letter: "R",
     color: "#5B5CF0",
     icon: "/icons/reshopi.jpg",
-    role: "Frontend Software Engineer, freelance",
+    role: "React Native/React JS Engineer, freelance",
     where: "Chile, remote",
-    when: "Apr to Dec 2025",
+    when: "Apr 2025 to Mar 2026",
     description: "A marketplace app for buying and selling products in Chile.",
     notification: "Launched in Chile on both stores",
     results: [
@@ -162,9 +195,9 @@ export const products = [
     letter: "E",
     color: "#22325E",
     icon: "/icons/ecm.png",
-    role: "Lead Software Engineer, freelance",
+    role: "Lead Software Engineer (Mobile Apps), freelance",
     where: "US, remote",
-    when: "Mar to Sep 2025",
+    when: "Mar to Oct 2025",
     description:
       "A document scanning app that sends paper documents straight into a secure ECM Central portal.",
     notification: "From idea to both app stores",
@@ -191,7 +224,7 @@ export const products = [
     letter: "G",
     color: "#EF5350",
     icon: "/icons/graana.png",
-    role: "Mobile Application Developer",
+    role: "Mobile Application Developer (React Native)",
     where: "Islamabad",
     when: "Aug 2019 to Feb 2023",
     description:
@@ -272,6 +305,93 @@ export const rescue = {
   availability: "Open to remote and contract work",
 };
 
+export const appCheckMailto =
+  "mailto:info@theharisamjad.com?subject=Free%20App%20Check&body=App%20Store%20or%20Google%20Play%20link%2C%20or%20website%3A%0A%0AWhat%27s%20bothering%20you%20most%20about%20it%3A%0A";
+
+export const services = {
+  title: "Ways to work with me",
+  lead: "Starting prices, so you can tell quickly if we're a fit. Before any paid work I send a one-page scope with a fixed price, and nothing starts until you agree to it.",
+  packages: [
+    {
+      id: "check",
+      name: "Free App Check",
+      summary: "Send me your app or website. I send back the 5 things I'd fix first.",
+      includes: "Crashes, speed, store review risks, in priority order. No call needed.",
+      price: "Free",
+      time: "48 hours",
+      cta: "Send your link",
+    },
+    {
+      id: "ship",
+      name: "Ship-It Sprint",
+      summary: "For an AI-built or half-finished app that isn't ready for real users.",
+      includes: "Crash reporting and fixes, faster startup, a proper backend where it needs one, and the release on both stores.",
+      price: "From $2,500",
+      time: "2 to 4 weeks",
+      cta: "Ask about this",
+    },
+    {
+      id: "launch",
+      name: "App Launch",
+      summary: "For an idea that needs to become an app people can download.",
+      includes: "iOS and Android app in React Native, backend, database and admin, with sign-in, payments and notifications if you need them.",
+      price: "From $8,000",
+      time: "6 to 10 weeks",
+      cta: "Ask about this",
+    },
+    {
+      id: "website",
+      name: "Business Website",
+      summary: "For a business that needs a site customers can find and act on.",
+      includes: "Fast on phones, written around what your customers search for, and set up for Google and AI assistants like ChatGPT.",
+      price: "From $1,500",
+      time: "2 to 3 weeks",
+      cta: "Ask about this",
+    },
+    {
+      id: "care",
+      name: "Care Plan",
+      summary: "For an app or site that's live and needs someone looking after it.",
+      includes: "Upgrades, crash monitoring and fixes, store releases and small changes each month.",
+      price: "From $600",
+      time: "per month",
+      cta: "Ask about this",
+    },
+  ],
+  howItRuns:
+    "How a project runs: we start with the free check or a short call, I send the scope and price, you get a build to try every week, and at the end the code and the accounts are in your name.",
+};
+
+export const faq = {
+  title: "Questions",
+  items: [
+    {
+      q: "Do you work with clients outside Pakistan?",
+      a: "Yes. I've worked remotely with teams in the US, the UAE, Nigeria and Chile.",
+    },
+    {
+      q: "Will I work with you directly?",
+      a: "Yes. I do the work myself, so you talk to the person writing the code.",
+    },
+    {
+      q: "My app was built with Lovable, Bolt, Cursor or v0. Can you work with it?",
+      a: "Yes. I fix what you have rather than rewriting it. If something really needs rebuilding, I'll explain why first.",
+    },
+    {
+      q: "Who owns the code?",
+      a: "You do. The code, store accounts and hosting stay in your name.",
+    },
+    {
+      q: "How do payments work?",
+      a: "Projects are paid in milestones, starting with a deposit. Care Plans are paid monthly.",
+    },
+    {
+      q: "Is the App Check really free?",
+      a: "Yes. You get the list whether or not we work together, and you can hand it to any developer.",
+    },
+  ],
+};
+
 export const about = {
   paragraphs: [
     "I'm a full-stack engineer based in Islamabad. Most of my work is React Native, and I usually own the backend behind the app too: the API, the database and the release pipeline.",
@@ -316,9 +436,9 @@ export const about = {
 };
 
 export const contact = {
-  title: "Hiring a full-stack engineer, or need an app built?",
+  title: "Need an app built, fixed or found?",
   description:
-    "I'm looking for a senior remote role, and I take on contract builds for mobile apps and their backends, including taking AI-built apps to production. Email is the quickest way to reach me.",
+    "Send me your app or website for a free check, or tell me about your idea. I'm also open to senior remote and contract roles. Email is the quickest way to reach me.",
 };
 
 // SEARCH ENGINE
@@ -326,7 +446,7 @@ export const SEO = {
   name: "Haris Amjad",
   title: "Haris Amjad | Senior Full-Stack Engineer, React Native",
   description:
-    "Haris Amjad turns AI-built apps into apps that ship. Senior React Native and React.js engineer for iOS and Android, with Node.js, NestJS and PostgreSQL backends. 8+ years, open to remote and contract work.",
+    "Haris Amjad takes apps from idea or AI draft to the App Store and Google Play. Senior React Native engineer offering a free App Check, fixed-price app rescue, app builds, websites that get found on Google and ChatGPT, and monthly care plans.",
   keywords: [
     "React Native developer",
     "React.js developer",
@@ -335,6 +455,9 @@ export const SEO = {
     "vibe-coded app to production",
     "Cursor Lovable Bolt app fix",
     "mobile app rescue",
+    "MVP app development",
+    "website development",
+    "AI search visibility",
     "full-stack engineer",
     "contract mobile developer",
     "remote React Native engineer",

@@ -8,7 +8,7 @@ export const ProductDetails = ({ product, picked }) => (
       className={`details__inner${picked ? " details__inner--picked" : ""}`}
     >
       <p className="details__meta">
-        {product.where}, {product.when}
+        {product.when ? `${product.where}, ${product.when}` : product.where}
       </p>
       <h3 className="details__name">{product.name}</h3>
       <p className="details__role">{product.role}</p>

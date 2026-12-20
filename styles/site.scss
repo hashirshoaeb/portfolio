@@ -234,6 +234,15 @@ button {
   animation: fade-up 0.7s var(--ease-out) 0.6s both;
 }
 
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+  margin-top: 32px;
+  animation: fade-up 0.7s var(--ease-out) 0.75s both;
+}
+
 // ----------------------------------------------------------------- work
 
 .work {
@@ -763,6 +772,141 @@ button {
     justify-self: start;
     transform: rotate(90deg);
   }
+}
+
+// ------------------------------------------------------------- services
+// A price list, laid out like the work table: one row per offer.
+
+.services__lead {
+  max-width: 40em;
+  margin-top: 28px;
+  font-size: clamp(17px, 1rem + 0.35vw, 20px);
+  color: var(--grey);
+}
+
+.offers {
+  margin-top: 40px;
+  border-top: 1px solid var(--ink);
+}
+
+.offer {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 5fr) minmax(210px, 2fr);
+  gap: 32px;
+  padding: 28px 12px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.offer--free {
+  background: var(--pine-tint);
+}
+
+.offer__name {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.offer__summary {
+  margin-top: 6px;
+}
+
+.offer__includes {
+  color: var(--grey);
+}
+
+.offer__cost {
+  text-align: right;
+}
+
+.offer__price {
+  @include condensed;
+  white-space: nowrap;
+  font-size: clamp(36px, 1.6rem + 1.2vw, 48px);
+
+  .offer--free & {
+    color: var(--pine);
+  }
+}
+
+.offer__time {
+  margin: 4px 0 10px;
+  font-size: 15px;
+  color: var(--grey);
+}
+
+.services__how {
+  max-width: 46em;
+  margin-top: 28px;
+}
+
+@media (max-width: 860px) {
+  .offer {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px 24px;
+  }
+
+  .offer__includes {
+    grid-column: 1;
+    font-size: 15px;
+  }
+
+  .offer__cost {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+}
+
+@media (max-width: 520px) {
+  .offer {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .offer__cost {
+    grid-column: 1;
+    grid-row: auto;
+    text-align: left;
+  }
+}
+
+// ------------------------------------------------------------------ faq
+
+.faq__list {
+  max-width: 52em;
+  margin-top: 24px;
+}
+
+.faq__item {
+  border-bottom: 1px solid var(--hairline);
+}
+
+.faq__q {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 0;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+
+  &::after {
+    content: "+";
+    font-size: 22px;
+    line-height: 1;
+    color: var(--pine);
+  }
+
+  .faq__item[open] &::after {
+    content: "−";
+  }
+}
+
+.faq__a {
+  padding-bottom: 20px;
+  color: var(--grey);
 }
 
 // ---------------------------------------------------------------- about

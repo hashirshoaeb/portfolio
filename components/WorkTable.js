@@ -36,7 +36,7 @@ export const WorkTable = ({ products, selectedId, onSelect }) => (
               </th>
               <td data-label="Role">{product.role}</td>
               <td data-label="Where and when">
-                {product.where}, {product.when}
+                {product.when ? `${product.where}, ${product.when}` : product.where}
               </td>
               <td data-label="Best result">{product.notification}</td>
             </tr>

@@ -5,9 +5,12 @@ import { Phone } from "../components/Phone";
 import { ProductDetails } from "../components/ProductDetails";
 import { WorkTable } from "../components/WorkTable";
 import { Rescue } from "../components/Rescue";
+import { Services } from "../components/Services";
+import { Faq } from "../components/Faq";
 import { About } from "../components/About";
 import { Contact } from "../components/Contact";
 import {
+  appCheckMailto,
   defaultProductId,
   hero,
   person,
@@ -55,6 +58,14 @@ export default function Home() {
             ))}
           </h1>
           <p className="hero__lead">{hero.lead}</p>
+          <div className="hero__actions">
+            <a className="button" href={appCheckMailto}>
+              {hero.primary}
+            </a>
+            <a className="text-link" href="#services">
+              {hero.secondary}
+            </a>
+          </div>
         </section>
 
         <section id="work" className="work wrap" aria-labelledby="work-title">
@@ -96,6 +107,10 @@ export default function Home() {
         />
 
         <Rescue />
+
+        <Services />
+
+        <Faq />
 
         <About />
       </main>
